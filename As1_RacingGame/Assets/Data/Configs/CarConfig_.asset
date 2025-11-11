@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7595b5cefd800c4fb54595d3646cffb, type: 3}
+  m_Name: CarConfig_
+  m_EditorClassIdentifier: Assembly-CSharp::CarData
+  _maxTorque: 1000
+  _maxSteerAngle: 25
+  _spoilerRatio: 0.1
+  _tireRPM: 6
+  _brakingTorque: 200
+  _maxSpeed: 200
+  _handBrakeSidewayStiffness: 0
+  _handBrakeForwardStiffness: 0
+  _slipThreshold: 0.6
+  _placementOffset: 0.01
+  _waypointDistance: 15
+  _brakingDistance: 6
+  _brakingOffset: 2
+  _spacingDistance: 2
+  _spacingOffset: 1
+  _brakingMultiplyAmount: 2
+  _numberOfGears: 5
+  _centerOfMassOffset: {x: 0, y: 0, z: 0}
+  _maxReverseSpeed: 30
+  _brakeForce: 1500
