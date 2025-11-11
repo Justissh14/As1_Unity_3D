@@ -498,7 +498,7 @@
                     "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";Keyboard&Mouse",
                     "action": "Braking",
                     "isComposite": false,
                     "isPartOfComposite": false
