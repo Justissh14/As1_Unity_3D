@@ -26,7 +26,7 @@ public class Car : MonoBehaviour
     protected float _accelerationInput;
     protected float _steeringInput;
     protected float _appliedBrakeForce;
-    protected float _currentSpeed;
+    public float _currentSpeed;
     protected float _revolution;
     protected bool _braking;
     protected float _reversing;
