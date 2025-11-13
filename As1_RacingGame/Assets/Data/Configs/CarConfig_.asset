@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7595b5cefd800c4fb54595d3646cffb, type: 3}
   m_Name: CarConfig_
   m_EditorClassIdentifier: Assembly-CSharp::CarData
-  _maxTorque: 1000
+  _maxTorque: 2000
   _maxSteerAngle: 25
   _spoilerRatio: 0.1
   _tireRPM: 6

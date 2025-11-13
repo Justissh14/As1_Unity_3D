@@ -8,6 +8,20 @@ public class Car : MonoBehaviour
     [SerializeField] protected Transform[] _wheelMeshes = null;
     [SerializeField] protected WheelCollider[] _wheelColliders = null;
     [SerializeField] protected Rigidbody _rigidbody = null;
+    [SerializeField] private Transform _steeringWheel = null;
+    [SerializeField] private float _steeringWheelRotationMultiplier = 4f;
+    [SerializeField] protected Transform _speedometerNeedle;
+    [SerializeField] protected float _minNeedleAngle = 40f;
+    [SerializeField] protected float _maxNeedleAngle = -220f;
+    [SerializeField] protected float _maxDisplaySpeed = 200f;
+    [SerializeField] protected float _needleSmoothSpeed = 6f;
+    [SerializeField] protected Transform _rpmNeedle;
+    [SerializeField] protected float _minRpmNeedleAngle;
+    [SerializeField] protected float _maxRpmNeedleAngle;
+    [SerializeField] protected float _maxDisplayRpm = 8000f;
+    [SerializeField] protected float _rpmNeedleSmoothSpeed = 6f;
+
+
 
     protected float _accelerationInput;
     protected float _steeringInput;
@@ -25,6 +39,10 @@ public class Car : MonoBehaviour
     private const float FRONT_WHEELS = 2;
     protected const float WHEEL_STIFFNESS = 1.0f;
 
+    private void Start()
+    {
+        _revolution = 800f;
+    }
     protected void Update()
     {
         for (int i = 0; i < FRONT_WHEELS; i++)
@@ -33,7 +51,20 @@ public class Car : MonoBehaviour
         }
 
         UpdateSpeed();
+        UpdateRevolution();
         RotateWheels();
+
+        if (_steeringWheel != null)
+        {
+            float targetRotation = _steeringInput * _carConfig.MaxSteerAngle * _steeringWheelRotationMultiplier;
+
+
+            float smoothZ = Mathf.LerpAngle(_steeringWheel.localEulerAngles.z, -targetRotation, Time.deltaTime * 8f);
+
+            _steeringWheel.localRotation = Quaternion.Euler(0f, 0f, smoothZ);
+        }
+
+
     }
 
     private void UpdateSpeed()
@@ -116,5 +147,25 @@ public class Car : MonoBehaviour
 
     }
 
+    private void UpdateRevolution()
+    {
+
+        float totalRpm = 0f;
+        int driveWheels = 2;
+
+        for (int i = 0; i < driveWheels; i++)
+        {
+            totalRpm += Mathf.Abs(_wheelColliders[i].rpm);
+        }
+
+        float averageRpm = totalRpm / driveWheels;
+        float idleRpm = 0f;
+        float gearRatio = 1.2f;
+        float targetRpm = Mathf.Max(idleRpm, averageRpm * gearRatio);
+
+        targetRpm += Mathf.Max(0f, _accelerationInput) * 2000f;
+        _revolution = Mathf.Lerp(_revolution, targetRpm, Time.deltaTime * 5f);
+        _revolution = Mathf.Clamp(_revolution, idleRpm, _maxDisplayRpm);
+    }
 
 }

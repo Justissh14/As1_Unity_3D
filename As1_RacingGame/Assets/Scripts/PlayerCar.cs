@@ -7,6 +7,30 @@ public class PlayerCar : Car
     new private void Update()
     {
         base.Update();
+
+        if (_speedometerNeedle != null)
+        {
+            float normalizedSpeed = Mathf.Clamp01(_currentSpeed / _maxDisplaySpeed);
+            float targetAngle = Mathf.Lerp(_minNeedleAngle, _maxNeedleAngle, normalizedSpeed);
+
+            _speedometerNeedle.localRotation = Quaternion.Lerp(
+                _speedometerNeedle.localRotation,
+                Quaternion.Euler(0f, 0f, targetAngle),
+                Time.deltaTime * _needleSmoothSpeed
+            );
+        }
+
+        if (_rpmNeedle != null)
+        {
+            float normalizedRpm = Mathf.Clamp01(_revolution / _maxDisplayRpm);
+            float targetRpmAngle = Mathf.LerpAngle(_minRpmNeedleAngle, _maxRpmNeedleAngle, normalizedRpm);
+            float currentZ = _rpmNeedle.localEulerAngles.z;
+            if (currentZ > 180f) currentZ -= 360f;
+            float newZ = Mathf.LerpAngle(currentZ, targetRpmAngle, Time.deltaTime * _rpmNeedleSmoothSpeed);
+            _rpmNeedle.localRotation = Quaternion.Euler(0f, 0f, newZ);
+        }
+
+
     }
 
     public void OnMove(InputValue value)
@@ -29,7 +53,7 @@ public class PlayerCar : Car
     public void OnBrake(InputValue value)
     {
         _braking = value.isPressed;
-        Debug.Log("braking");
+        //Debug.Log("braking");
     }
 
     public void OnFlip(InputValue value)
