@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7595b5cefd800c4fb54595d3646cffb, type: 3}
   m_Name: CarConfig_
   m_EditorClassIdentifier: Assembly-CSharp::CarData
-  _maxTorque: 2000
+  _maxTorque: 5000
   _maxSteerAngle: 25
   _spoilerRatio: 0.1
   _tireRPM: 6
@@ -31,4 +31,4 @@ MonoBehaviour:
   _numberOfGears: 5
   _centerOfMassOffset: {x: 0, y: 0, z: 0}
   _maxReverseSpeed: 30
-  _brakeForce: 1500
+  _brakeForce: 2500
