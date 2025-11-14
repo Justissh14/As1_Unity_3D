@@ -37832,6 +37832,13 @@ MonoBehaviour:
     maxSpeed: 10
     carPrefabs:
     - {fileID: 6062281696237184543, guid: cdf2dc91e97b4704482a2d41e8fad78c, type: 3}
+    - {fileID: 8848619926599369272, guid: b4aa7f1f5b3ee834d81b0f6579c06537, type: 3}
+    - {fileID: 7388204015637399842, guid: c74ae47e7b0c5f646b03fe0ab30cdba5, type: 3}
+    - {fileID: 5759842536150561058, guid: 2ceecb5c032efe3498c7bbc568849310, type: 3}
+    - {fileID: 3152253073203243881, guid: 2975f270972870a458a0e59af74f2ab8, type: 3}
+    - {fileID: 8336289556330355219, guid: 1670dd801bb052349a3bbcd1bf856935, type: 3}
+    - {fileID: 2821455816113679410, guid: c878d79546e22704fb93f601da53ac39, type: 3}
+    - {fileID: 5837086403718296483, guid: c514ec5767a80dc4f93dd06c6f075048, type: 3}
     spawnInterval: 3
   - spawnPoint: {fileID: 2100970034}
     path: {fileID: 2092938907}
@@ -37839,6 +37846,13 @@ MonoBehaviour:
     maxSpeed: 13
     carPrefabs:
     - {fileID: 6062281696237184543, guid: cdf2dc91e97b4704482a2d41e8fad78c, type: 3}
+    - {fileID: 8848619926599369272, guid: b4aa7f1f5b3ee834d81b0f6579c06537, type: 3}
+    - {fileID: 7388204015637399842, guid: c74ae47e7b0c5f646b03fe0ab30cdba5, type: 3}
+    - {fileID: 5759842536150561058, guid: 2ceecb5c032efe3498c7bbc568849310, type: 3}
+    - {fileID: 3152253073203243881, guid: 2975f270972870a458a0e59af74f2ab8, type: 3}
+    - {fileID: 8336289556330355219, guid: 1670dd801bb052349a3bbcd1bf856935, type: 3}
+    - {fileID: 2821455816113679410, guid: c878d79546e22704fb93f601da53ac39, type: 3}
+    - {fileID: 5837086403718296483, guid: c514ec5767a80dc4f93dd06c6f075048, type: 3}
     spawnInterval: 4
   - spawnPoint: {fileID: 1841289134}
     path: {fileID: 764928782}
@@ -37846,6 +37860,13 @@ MonoBehaviour:
     maxSpeed: 16
     carPrefabs:
     - {fileID: 6062281696237184543, guid: cdf2dc91e97b4704482a2d41e8fad78c, type: 3}
+    - {fileID: 8848619926599369272, guid: b4aa7f1f5b3ee834d81b0f6579c06537, type: 3}
+    - {fileID: 7388204015637399842, guid: c74ae47e7b0c5f646b03fe0ab30cdba5, type: 3}
+    - {fileID: 5759842536150561058, guid: 2ceecb5c032efe3498c7bbc568849310, type: 3}
+    - {fileID: 3152253073203243881, guid: 2975f270972870a458a0e59af74f2ab8, type: 3}
+    - {fileID: 8336289556330355219, guid: 1670dd801bb052349a3bbcd1bf856935, type: 3}
+    - {fileID: 2821455816113679410, guid: c878d79546e22704fb93f601da53ac39, type: 3}
+    - {fileID: 5837086403718296483, guid: c514ec5767a80dc4f93dd06c6f075048, type: 3}
     spawnInterval: 5
   - spawnPoint: {fileID: 2026934033}
     path: {fileID: 1223044397}
@@ -37853,6 +37874,13 @@ MonoBehaviour:
     maxSpeed: 16
     carPrefabs:
     - {fileID: 6062281696237184543, guid: cdf2dc91e97b4704482a2d41e8fad78c, type: 3}
+    - {fileID: 8848619926599369272, guid: b4aa7f1f5b3ee834d81b0f6579c06537, type: 3}
+    - {fileID: 7388204015637399842, guid: c74ae47e7b0c5f646b03fe0ab30cdba5, type: 3}
+    - {fileID: 5759842536150561058, guid: 2ceecb5c032efe3498c7bbc568849310, type: 3}
+    - {fileID: 3152253073203243881, guid: 2975f270972870a458a0e59af74f2ab8, type: 3}
+    - {fileID: 8336289556330355219, guid: 1670dd801bb052349a3bbcd1bf856935, type: 3}
+    - {fileID: 2821455816113679410, guid: c878d79546e22704fb93f601da53ac39, type: 3}
+    - {fileID: 5837086403718296483, guid: c514ec5767a80dc4f93dd06c6f075048, type: 3}
     spawnInterval: 5
   - spawnPoint: {fileID: 563442518}
     path: {fileID: 1343222564}
@@ -37860,6 +37888,13 @@ MonoBehaviour:
     maxSpeed: 13
     carPrefabs:
     - {fileID: 6062281696237184543, guid: cdf2dc91e97b4704482a2d41e8fad78c, type: 3}
+    - {fileID: 8848619926599369272, guid: b4aa7f1f5b3ee834d81b0f6579c06537, type: 3}
+    - {fileID: 7388204015637399842, guid: c74ae47e7b0c5f646b03fe0ab30cdba5, type: 3}
+    - {fileID: 5759842536150561058, guid: 2ceecb5c032efe3498c7bbc568849310, type: 3}
+    - {fileID: 3152253073203243881, guid: 2975f270972870a458a0e59af74f2ab8, type: 3}
+    - {fileID: 8336289556330355219, guid: 1670dd801bb052349a3bbcd1bf856935, type: 3}
+    - {fileID: 2821455816113679410, guid: c878d79546e22704fb93f601da53ac39, type: 3}
+    - {fileID: 5837086403718296483, guid: c514ec5767a80dc4f93dd06c6f075048, type: 3}
     spawnInterval: 4
   - spawnPoint: {fileID: 906564623}
     path: {fileID: 613257762}
@@ -37867,6 +37902,13 @@ MonoBehaviour:
     maxSpeed: 10
     carPrefabs:
     - {fileID: 6062281696237184543, guid: cdf2dc91e97b4704482a2d41e8fad78c, type: 3}
+    - {fileID: 8848619926599369272, guid: b4aa7f1f5b3ee834d81b0f6579c06537, type: 3}
+    - {fileID: 7388204015637399842, guid: c74ae47e7b0c5f646b03fe0ab30cdba5, type: 3}
+    - {fileID: 5759842536150561058, guid: 2ceecb5c032efe3498c7bbc568849310, type: 3}
+    - {fileID: 3152253073203243881, guid: 2975f270972870a458a0e59af74f2ab8, type: 3}
+    - {fileID: 8336289556330355219, guid: 1670dd801bb052349a3bbcd1bf856935, type: 3}
+    - {fileID: 2821455816113679410, guid: c878d79546e22704fb93f601da53ac39, type: 3}
+    - {fileID: 5837086403718296483, guid: c514ec5767a80dc4f93dd06c6f075048, type: 3}
     spawnInterval: 3
 --- !u!4 &346368725
 Transform:
@@ -129929,7 +129971,8 @@ Transform:
   m_LocalPosition: {x: -512, y: 0, z: -500}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1227496123}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1162152619
@@ -138156,6 +138199,99 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1227302997}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1227496122
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1227496123}
+  - component: {fileID: 1227496125}
+  - component: {fileID: 1227496124}
+  m_Layer: 0
+  m_Name: Terrain_(488.00, 0.00, -500.00)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 2147483647
+  m_IsActive: 1
+--- !u!4 &1227496123
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227496122}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1000, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1161393000}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!154 &1227496124
+TerrainCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227496122}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_TerrainData: {fileID: 15600000, guid: 01bb0ffa5dd200b4ab2816fde6e467cd, type: 2}
+  m_EnableTreeColliders: 1
+--- !u!218 &1227496125
+Terrain:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227496122}
+  m_Enabled: 1
+  serializedVersion: 6
+  m_TerrainData: {fileID: 15600000, guid: 01bb0ffa5dd200b4ab2816fde6e467cd, type: 2}
+  m_TreeDistance: 5000
+  m_TreeBillboardDistance: 50
+  m_TreeCrossFadeLength: 5
+  m_TreeMaximumFullLODCount: 50
+  m_DetailObjectDistance: 80
+  m_DetailObjectDensity: 1
+  m_HeightmapPixelError: 5
+  m_SplatMapDistance: 1000
+  m_HeightmapMinimumLODSimplification: 0
+  m_HeightmapMaximumLOD: 0
+  m_ShadowCastingMode: 2
+  m_DrawHeightmap: 1
+  m_DrawInstanced: 0
+  m_DrawTreesAndFoliage: 1
+  m_StaticShadowCaster: 0
+  m_IgnoreQualitySettings: 0
+  m_ReflectionProbeUsage: 1
+  m_MaterialTemplate: {fileID: 2100000, guid: 594ea882c5a793440b60ff72d896021e, type: 2}
+  m_BakeLightProbesForTrees: 1
+  m_PreserveTreePrototypeLayers: 0
+  m_DeringLightProbesForTrees: 1
+  m_ReceiveGI: 1
+  m_ScaleInLightmap: 0.0256
+  m_LightmapParameters: {fileID: 15203, guid: 0000000000000000f000000000000000, type: 0}
+  m_GroupingID: 0
+  m_RenderingLayerMask: 1
+  m_AllowAutoConnect: 1
+  m_EnableHeightmapRayTracing: 1
+  m_EnableTreesAndDetailsRayTracing: 0
+  m_TreeMotionVectorModeOverride: 3
 --- !u!1 &1228144344
 GameObject:
   m_ObjectHideFlags: 0
