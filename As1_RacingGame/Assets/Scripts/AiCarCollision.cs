@@ -2,31 +2,43 @@ using UnityEngine;
 
 public class AiCarCollision : MonoBehaviour
 {
-    public float collisionSpeedThreshold = 50f;
-    private GameObject player;
+    public float reEnableCollisionSpeed = 10f;
+    public float disableCollisionSpeed = 5f;
+
+    private Collider aiCollider;
+    private Collider playerCollider;
     private PlayerCar playerCar;
-    private Collider carCollider;
+
+    private bool collisionDisabled = false;
 
     void Start()
     {
-        player = GameObject.FindWithTag("Player");
-        if (player != null)
-        {
-            playerCar = player.GetComponent<PlayerCar>();
-            carCollider = GetComponent<Collider>();
-            if (carCollider != null)
-                Physics.IgnoreCollision(carCollider, player.GetComponent<Collider>(), true);
-        }
+        GameObject player = GameObject.FindWithTag("Player");
+        if (player == null) return;
+
+        playerCar = player.GetComponent<PlayerCar>();
+        playerCollider = player.GetComponentInChildren<Collider>();
+        aiCollider = GetComponent<Collider>();
+
+        if (aiCollider == null || playerCollider == null) return;
     }
 
     void Update()
     {
-        if (playerCar == null || carCollider == null) return;
+        if (playerCar == null) return;
 
-        float playerSpeed = playerCar._currentSpeed;
-        if (playerSpeed > collisionSpeedThreshold)
-            Physics.IgnoreCollision(carCollider, player.GetComponent<Collider>(), false);
-        else
-            Physics.IgnoreCollision(carCollider, player.GetComponent<Collider>(), true);
+        float speed = playerCar._currentSpeed;
+
+        if (!collisionDisabled && speed <= disableCollisionSpeed)
+        {
+            Physics.IgnoreCollision(aiCollider, playerCollider, true);
+            collisionDisabled = true;
+        }
+
+        if (collisionDisabled && speed >= reEnableCollisionSpeed)
+        {
+            Physics.IgnoreCollision(aiCollider, playerCollider, false);
+            collisionDisabled = false;
+        }
     }
 }

@@ -22,7 +22,7 @@ public class CarData : ScriptableObject
     [SerializeField] private int _numberOfGears = 0;
     [SerializeField] private Vector3 _centerOfMassOffset = Vector3.zero;
     [SerializeField] private float _maxReverseSpeed = 30f;
-    [SerializeField] private float _brakeForce = 1500f;
+    [SerializeField] private float _brakeForce = 5000f;
 
 
     public float MaxTorque => _maxTorque;

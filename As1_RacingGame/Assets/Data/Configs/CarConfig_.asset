@@ -19,8 +19,8 @@ MonoBehaviour:
   _brakingTorque: 200
   _maxSpeed: 200
   _handBrakeSidewayStiffness: 0
-  _handBrakeForwardStiffness: 0
-  _slipThreshold: 0.6
+  _handBrakeForwardStiffness: 2
+  _slipThreshold: -1.16
   _placementOffset: 0.01
   _waypointDistance: 15
   _brakingDistance: 6
@@ -29,6 +29,6 @@ MonoBehaviour:
   _spacingOffset: 1
   _brakingMultiplyAmount: 2
   _numberOfGears: 5
-  _centerOfMassOffset: {x: 0, y: 0, z: 0}
+  _centerOfMassOffset: {x: 0, y: -5, z: 0}
   _maxReverseSpeed: 30
-  _brakeForce: 2500
+  _brakeForce: 15000

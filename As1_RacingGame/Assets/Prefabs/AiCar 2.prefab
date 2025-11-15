@@ -16319,12 +16319,13 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7388204015637399842}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34cdd1c1db3f5534aa7e98b70f5a6537, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AiCarCollision
-  collisionSpeedThreshold: 20
+  reEnableCollisionSpeed: 10
+  disableCollisionSpeed: 5
 --- !u!1 &7391747980488070534
 GameObject:
   m_ObjectHideFlags: 0

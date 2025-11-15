@@ -8,6 +8,13 @@ public class PlayerCar : Car
     {
         base.Update();
 
+        bool disable = _currentSpeed <= 50f;
+        Physics.IgnoreLayerCollision(
+            LayerMask.NameToLayer("Player"),
+            LayerMask.NameToLayer("Traffic"),
+            disable);
+
+
         if (_speedometerNeedle != null)
         {
             float normalizedSpeed = Mathf.Clamp01(_currentSpeed / _maxDisplaySpeed);
