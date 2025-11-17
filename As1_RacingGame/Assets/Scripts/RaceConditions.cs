@@ -4,9 +4,16 @@ using UnityEngine.SceneManagement;
 public class RaceManager : MonoBehaviour
 {
     public GameObject finishLine;
-    private void OnTriggerEnter(Collider collision)
+
+    private void OnTriggerEnter(Collider other)
     {
-        Destroy(finishLine);
-        SceneManager.LoadScene("Success");
+        if (other.CompareTag("Player"))
+        {
+            Debug.Log("Player crossed finish line!");
+            if (finishLine != null)
+                Destroy(finishLine);
+
+            SceneManager.LoadScene("Success");
+        }
     }
 }

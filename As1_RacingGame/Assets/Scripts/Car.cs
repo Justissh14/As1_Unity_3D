@@ -71,7 +71,7 @@ public class Car : MonoBehaviour
     {
         var localVelocity = transform.InverseTransformDirection(_rigidbody.linearVelocity);
 
-        // Convert from m/s to km/h
+        
         _currentSpeed = localVelocity.z * KMH;
 
         //Brakinglogic
