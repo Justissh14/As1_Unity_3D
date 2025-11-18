@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections;
 using UnityEngine.SceneManagement;
+using TMPro;
 
 public class MainMenuManager : MonoBehaviour
 {
@@ -11,8 +12,9 @@ public class MainMenuManager : MonoBehaviour
     public GameObject playerCar;
     public Canvas mainMenuCanvas;
     public Canvas loadingScreen;
+    public TextMeshProUGUI goText;
 
-  
+
     public void OnPlay()
     {
       mainMenuCanvas.gameObject.SetActive(false);
@@ -53,7 +55,15 @@ public class MainMenuManager : MonoBehaviour
         loadingScreen.gameObject.SetActive(false);
         playerCar.SetActive(true);
         policeCar.SetActive(true);
-        Debug.Log("CountDone");
+        StartCoroutine(ShowGoText());
+
+    }
+
+    IEnumerator ShowGoText()
+    {
+        goText.gameObject.SetActive(true);
+        yield return new WaitForSeconds(5f);
+        goText.gameObject.SetActive(false);
 
     }
 
