@@ -1,8 +1,50 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+
 public class PlayerCar : Car
 {
+    [SerializeField] private Material _black;
+    [SerializeField] private Material _blue;
+    [SerializeField] private Material _green;
+    [SerializeField] private Material _grey;
+    [SerializeField] private Material _orange;
+    [SerializeField] private Material _yellow;
+    [SerializeField] private Material _purple;
+    [SerializeField] private Material _red;
+    [SerializeField] private Material _pink;
+    [SerializeField] private Material _white;
+
+    [SerializeField] private MeshRenderer[] interiorParts;
+
+    private void Apply(Material mat)
+    {
+        foreach (MeshRenderer r in interiorParts)
+        {
+            r.material = mat;
+        }
+    }
+    private void Start()
+    {
+        int colorIndex = PlayerPrefs.GetInt("InteriorColor", 0);
+
+        switch (colorIndex)
+        {
+            case 0: Apply(_black); break;
+            case 1: Apply(_blue); break;
+            case 2: Apply(_green); break;
+            case 3: Apply(_grey); break;
+            case 4: Apply(_orange); break;
+            case 5: Apply(_yellow); break;
+            case 6: Apply(_purple); break;
+            case 7: Apply(_red); break;
+            case 8: Apply(_pink); break;
+            case 9: Apply(_white); break;
+        }
+    }
+
+
     //Update called once per frame
     new private void Update()
     {
@@ -87,6 +129,8 @@ public class PlayerCar : Car
 
         Debug.Log("carfliped");
     }
+
+    
 
 
 }
