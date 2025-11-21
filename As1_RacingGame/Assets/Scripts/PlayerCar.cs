@@ -126,7 +126,7 @@ public class PlayerCar : Car
         transform.rotation = Quaternion.Euler(0f, euler.y, 0f);
         rb.isKinematic = false;
 
-        Debug.Log("carfliped");
+        //Debug.Log("carfliped");
     }
 
     

@@ -16,7 +16,7 @@ MonoBehaviour:
   _maxSteerAngle: 25
   _spoilerRatio: 0.1
   _tireRPM: 6
-  _brakingTorque: 200
+  _brakingTorque: 500
   _maxSpeed: 200
   _handBrakeSidewayStiffness: 0
   _handBrakeForwardStiffness: 2
@@ -29,6 +29,6 @@ MonoBehaviour:
   _spacingOffset: 1
   _brakingMultiplyAmount: 2
   _numberOfGears: 5
-  _centerOfMassOffset: {x: 0, y: -5, z: 0}
+  _centerOfMassOffset: {x: 0, y: -10, z: 0}
   _maxReverseSpeed: 30
   _brakeForce: 15000
