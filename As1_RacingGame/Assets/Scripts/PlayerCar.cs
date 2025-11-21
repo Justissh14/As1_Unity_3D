@@ -25,7 +25,7 @@ public class PlayerCar : Car
             r.material = mat;
         }
     }
-    private void Start()
+    private void Awake()
     {
         int colorIndex = PlayerPrefs.GetInt("InteriorColor", 0);
 
@@ -43,7 +43,6 @@ public class PlayerCar : Car
             case 9: Apply(_white); break;
         }
     }
-
 
     //Update called once per frame
     new private void Update()

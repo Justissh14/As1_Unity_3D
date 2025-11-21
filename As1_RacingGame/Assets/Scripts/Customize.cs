@@ -1,6 +1,7 @@
 using UnityEngine;
 
 
+
 public class Customize : MonoBehaviour
 {
     [SerializeField] private GameObject carPrefab;
@@ -20,6 +21,8 @@ public class Customize : MonoBehaviour
 
     private void Awake()
     {
+       
+
         int colorIndex = PlayerPrefs.GetInt("InteriorColor", 0);
         switch (colorIndex)
         {

@@ -1,2 +1,22 @@
 fileFormatVersion: 2
 guid: eaf9e2f965f4adf47b74588a60257ee9
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - carPrefab: {fileID: 3958888127658454238, guid: 6045932d7bddbc148baeef3c99bc82ec, type: 3}
+  - _black: {fileID: 2100000, guid: 6a9436eda24c8cd478952c81dc6bf21e, type: 2}
+  - _blue: {fileID: 2100000, guid: 4a030a35511d1df4090d331a3153d6f8, type: 2}
+  - _green: {fileID: 2100000, guid: 1dd023991ffbcb341b12396c92a98d46, type: 2}
+  - _grey: {fileID: 2100000, guid: 8465e15770fa93c498fd1ef8531d5801, type: 2}
+  - _orange: {fileID: 2100000, guid: f14198349b418644e86c287102c2ef9c, type: 2}
+  - _yellow: {fileID: 2100000, guid: cb849c84ba4d44a4885dd4238df37a63, type: 2}
+  - _purple: {fileID: 2100000, guid: 7e7d59fa5f15aca4a99c3cc1ac031dbf, type: 2}
+  - _red: {fileID: 2100000, guid: c6f5b21a10718514f81b562511c034cf, type: 2}
+  - _pink: {fileID: 2100000, guid: 7d816fbc6470b3645a7600033268bd9e, type: 2}
+  - _white: {fileID: 2100000, guid: 657ea328b2ceaa8459bf4d951148f7aa, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

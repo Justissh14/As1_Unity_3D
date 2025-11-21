@@ -23,6 +23,12 @@ public class MainMenuManager : MonoBehaviour
 
     }
 
+    public void OnCustomize()
+    {
+        SceneManager.LoadScene("Customization");
+    }
+
+
     //I plan on adding the new game modes here later
 
     public void OnQuit()
